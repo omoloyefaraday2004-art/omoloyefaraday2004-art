@@ -1,5 +1,7 @@
-## Hi there 👋
+## Hi there 👋,my name is Omoloye Michael Adebayo 
+I'm Mining Engineering Student 
 
+QW-AEIGY0
 <!--
 **omoloyefaraday2004-art/omoloyefaraday2004-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
